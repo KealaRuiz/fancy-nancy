@@ -1,2 +1,2 @@
 # fancy-nancy
-My first repository on GitHub
+I love camping, pasta, the color orange
